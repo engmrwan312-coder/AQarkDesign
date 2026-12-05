@@ -81,9 +81,7 @@ function Login({db,onLogin}){
    ${e&&html`<div className="text-red-600 text-sm">${e}</div>`}
    <button className=${btn+' w-full'} onClick=${go}>تسجيل الدخول</button>
   <//>
-  <${Card} c="text-sm text-slate-700 space-y-1"><div className="font-bold mb-1">حسابات تجريبية (اضغط للتعبئة)</div>
-   ${[['admin','مدير'],['eng','مهندس / استشاري'],['sup','مشرف موقع']].map(([n,l])=>html`<button key=${n} className="w-full flex justify-between bg-slate-50 hover:bg-slate-100 rounded-lg px-3 py-2" onClick=${()=>{setU(n);setP('123')}}><span>${l}</span><span dir="ltr" className="font-mono">${n} / 123</span></button>`)}
-  <//></div></div>`;
+</div></div>`;
 }
 
 const Pick=({t,cap,l,i,add})=>html`<label className=${btn+' cursor-pointer text-sm'}><${Ic} n=${i} s=${18}/> ${l}<input type="file" accept=${t==='v'?'video/*':'image/*'} capture=${cap?'environment':undefined} multiple=${!cap} className="hidden" onChange=${e=>add(e,t)}/></label>`;
